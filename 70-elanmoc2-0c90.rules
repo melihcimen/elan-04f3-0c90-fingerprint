@@ -1,0 +1,4 @@
+# ELAN 04f3:0c90 (ELAN:ARM-M4) match-on-chip fingerprint reader.
+# Matches what upstream libfprint's generated autosuspend rules do for
+# supported readers, so the sensor is not runtime-suspended mid-operation.
+ACTION=="add|change", SUBSYSTEM=="usb", ATTR{idVendor}=="04f3", ATTR{idProduct}=="0c90", TEST=="power/control", ATTR{power/control}="auto"
