@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt=""></p>
+
 # ELAN 04f3:0c90 fingerprint driver for Linux
 
 A driver for the ELAN `04f3:0c90` fingerprint reader (`ELAN:ARM-M4`), built
