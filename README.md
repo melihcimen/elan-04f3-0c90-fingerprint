@@ -22,6 +22,19 @@ libfprint with TOD ("Touch OEM Driver") support, which loads extra drivers
 from a folder. So this driver is a separate `.so` file: your libfprint package
 stays as it is, and package updates do not overwrite the driver.
 
+## Upstream status
+
+There is an open merge request for official support:
+[libfprint !641](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/641)
+(tested on an ASUS Vivobook X1404ZA). It uses the older `elanmoc` driver
+instead of `elanmoc2`. When it is merged and your distribution ships that
+libfprint version, use upstream and remove this module.
+
+Until then, this module works on Ubuntu and Debian without rebuilding
+libfprint. One difference: if a finger is already enrolled on the sensor (for
+example in Windows Hello), this driver reuses that slot instead of using a new
+one. The sensor only has a few slots, and Linux cannot free them.
+
 ## Install
 
 ```sh
