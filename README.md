@@ -55,6 +55,10 @@ fprintd-enroll -f right-index-finger
 fprintd-verify
 ```
 
+This is how it looks on my laptop after enrolling one finger:
+
+<img src="assets/terminal-check.png" width="720" alt="lsusb shows 04f3:0c90 and fprintd-list shows one enrolled finger on ELAN Match-on-Chip 2">
+
 To turn on fingerprint login: `sudo pam-auth-update` and select
 "Fingerprint authentication".
 
