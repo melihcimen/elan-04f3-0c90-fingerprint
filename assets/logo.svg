@@ -2,8 +2,7 @@
 <rect x="16" y="16" width="224" height="224" rx="48" fill="#2d2d2d"/>
 <rect x="16.5" y="16.5" width="223" height="223" rx="47.5" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
 
-<path d="M110 196 V138 a18 18 0 0 1 36 0 V176" stroke="#e95420" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<path d="M90 186 V138 a38 38 0 0 1 76 0 V196" stroke="#f6f5f4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<path d="M70 164 V138 a58 58 0 0 1 116 0 V178" stroke="#f6f5f4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<path d="M58 104 a78 78 0 0 1 140 0" stroke="#f6f5f4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M108 196 V136 a20 20 0 0 1 40 0 V180" stroke="#e95420" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M82 188 V136 a46 46 0 0 1 92 0 V200" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M56 168 V136 a72 72 0 0 1 144 0 V180" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>
